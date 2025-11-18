@@ -31,4 +31,7 @@ public class Servicio {
     private String horario;
     private boolean estado;
     
+    @Column(name = "tiempo_aproximado")
+    private Integer tiempoAproximado; // Tiempo aproximado de visita en minutos
+    
 }
